@@ -3,6 +3,14 @@
 Diário de construção deste projeto. Uma seção por dia, mais recente no topo.
 O BIP Reporter lê as seções pela data do cabeçalho — mantenha o formato `## AAAA-MM-DD`.
 
+## 2026-12-10
+
+**Feito:** Maestro passa a manter toda a equipe numa única banda do Maestri: recruta já entra nela e só sai ao ser dispensado. A seção de Build Log do Maestro foi reescrita — no fim da sessão, o Maestro redige a entrada e um Git Manager grava, commita e dá push. Este repo passa a registrar cada sync no BUILDLOG, e 5 roles que ainda não estavam versionadas entraram nele.
+**Por quê:** Pedido do usuário para acompanhar todos os agentes numa janela só, como um chat; e a seção de Build Log do Maestro estava quebrada desde a primeira versão, sem nenhum agente capaz de cumpri-la.
+**Decisões:** A banda virou pedido permanente na role, para vencer o padrão do Maestri de deixar recrutas soltos; o push de fim de sessão fica com o Git Manager, sem abrir exceção para o Committer.
+**Travou/aprendi:** Textos entre crases gravados pela linha de comando sumiram sem aviso, e a seção nunca funcionou; regras de "só mexa nestes arquivos" deixaram o BUILDLOG deste repo sem dono por 7 syncs.
+**Próximo:** Levar a banda aos workspaces ativos com o prompt geral e observar o primeiro fechamento de sessão com o novo Build Log.
+
 ## 2026-09-23
 
 **Feito:** Transição do ecossistema de agentes para papéis especializados (Backend Builder, Frontend Builder, Infra Engineer, UI/UX Designer e Investigator), com remoção do Builder genérico e do Maestro Design; Maestro atualizado com execução paralela por padrão e fluxo formal de diagnóstico de bugs; partitura Orchestrator Default atualizada para a nova estrutura.
