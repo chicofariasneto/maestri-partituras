@@ -3,6 +3,14 @@
 Diário de construção deste projeto. Uma seção por dia, mais recente no topo.
 O BIP Reporter lê as seções pela data do cabeçalho — mantenha o formato `## AAAA-MM-DD`.
 
+## 2026-12-22
+
+**Feito:** O Maestro deixou de usar a nota RESULTS. O histórico fica no commit de cada tarefa, no BUILDLOG e no resumo final da sessão, que agora lista os commits, as sugestões dos Builders e as trocas de provedor por limite.
+**Por quê:** A nota tinha virado um log sem fim, regravado a cada tarefa: no maior workspace passou de mil entradas e quase 2 MB. Ficou inutilizável e era uma das causas prováveis da lentidão do Maestri.
+**Decisões:** Tarefa bloqueada segue marcada no TODO, com o motivo em poucas palavras na linha do ACTIONS. O rascunho do BUILDLOG sai das tarefas commitadas na sessão.
+**Travou/aprendi:** Perde-se o registro detalhado de cada tarefa (verificação e docs das tarefas COMPLEX); o commit passa a ser a fonte.
+**Próximo:** Cada Maestro apaga a sua nota RESULTS; a partitura Orchestrator Default ainda precisa ser salva sem ela.
+
 ## 2026-12-21
 
 **Feito:** O Maestro passa a seguir o roteamento da nota AI-TIERS: cada tipo de trabalho vai para o provedor definido ali (Claude, Codex ou Antigravity), a revisão é sempre feita por um provedor diferente de quem construiu, e o failover por limite de uso passa a ter 3 vias.
